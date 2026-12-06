@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based SmartFuel System ⛽
 **Department of SWE • Daffodil International University (DIU)**  
 **Course:** SE331 Software Engineering Design Capstone Project (Fall 2026)  
@@ -134,3 +135,33 @@ For quick evaluation, click the **"1-Click Quick Demo Switcher"** on the Sign In
 | **Station Manager 2** | `manager2@gulshan.com` | `Manager@123` | Meghna Petroleum - Gulshan 2 (Demonstrates Low & Out badges) |
 | **Station Manager 3** | `manager3@mirpur.com` | `Manager@123` | Jamuna Oil - Mirpur 10 (Pending verification for Admin test) |
 | **Customer** | `customer@gmail.com` | `Customer@123` | End-user / Vehicle Owner |
+=======
+Smartfuel
+AI-Powered Smart Fuel Management System
+
+About the project
+SmartFuel is a web-based platform designed to make fuel ordering and fuel station management easier. It connects customers, station managers, administrators, and delivery personnel in one system.
+
+Key Features
+Customer Registration and Login
+Online Fuel Ordering
+Admin Dashboard
+Station Manager Dashboard
+Fuel Availability Management
+Delivery Management
+Order Tracking
+User Roles
+Customer
+Admin
+Station Manager
+Delivery Boy
+Project Goals
+The main goal of SmartFuel is to make fuel management easier, faster, and more efficient through a digital platform.
+
+Technologies
+Frontend: React, JavaScript
+Backend: Python
+Database: SQlite
+Project Status
+Currently Under Development.
+>>>>>>> 84e7ea5f2f8f7a3d204174c3af8ef409cb870afa
